@@ -186,7 +186,11 @@ tempoeral dead zone (TDZ) is the period between entering a scope and declaring a
 === compares both value and data type 
 */
 //Q4
-/*
-
-
+/* A try...catch is a javascript mechanism used to handle runtime errors,it is useful to prevent application crashes,
+it is helpful for the user to find out the erros.
+*/
+//Q5
+/* 
+type conversion this happens when user is mannually convert types in js, type coersion happens when js 
+is converting types by itself
 */
